@@ -12,6 +12,8 @@ Eerste opzet: statische HTML/CSS/JS, geen build-stap. Opbouw als een "hub" (zwev
 | `hr-advies.html` | HR advies |
 | `coaching.html` | Coaching |
 | `over-mij.html` | Over Hanin, waarom Hanin, alle ervaringen (`#ervaringen`) |
+| `algemene-voorwaarden.html` | Algemene voorwaarden (concept) |
+| `privacy.html` | Privacyverklaring (concept) |
 
 ## Stijl
 
@@ -47,3 +49,6 @@ Settings → Pages → Deploy from a branch → `main` / root.
 - [ ] Favicon.
 - [ ] Bij een eigen domein: de absolute URL's in `og:url`, `og:image` en `canonical` (in de `<head>` van elke pagina) aanpassen.
 - [ ] Teksten laten nalezen door Hanin.
+- [ ] Algemene voorwaarden en privacyverklaring: termijnen tussen [haken] bevestigen, laten controleren, daarna de conceptmelding bovenaan verwijderen.
+- [ ] Btw-identificatienummer in de footer (wettelijk verplicht als BetterbyHanin btw-plichtig is).
+- [ ] Google Fonts en Wix-afbeeldingen zelf hosten, zodat er geen IP-adressen naar derden gaan (privacyverklaring daarna aanpassen).

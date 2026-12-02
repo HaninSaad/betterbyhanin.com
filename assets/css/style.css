@@ -752,6 +752,38 @@ blockquote.quote-text { margin: 0; }
   font-size: 15px;
 }
 .footer a { color: var(--slate); }
+.footer__id,
+.footer__links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+
+/* Juridische pagina's ---------------------------------------------------- */
+
+.concept-note {
+  margin: 0 0 var(--gap);
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  background: rgba(216, 199, 189, 0.55);
+  border: 1px dashed rgba(34, 73, 90, 0.35);
+  color: var(--petrol);
+  font-size: 17px;
+}
+
+mark.todo {
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(216, 199, 189, 0.8);
+  color: var(--petrol);
+}
+
+.legal h2 { font-size: 26px; margin-top: 1.8em; scroll-margin-top: 24px; }
+.legal ul { padding-left: 1.2em; }
+.legal li { font-size: 19px; line-height: 1.65; }
+.legal li + li { margin-top: 0.4em; }
+.legal a { color: var(--petrol); text-underline-offset: 3px; }
+.legal__date { color: var(--muted); font-size: 16px !important; }
+
+.toc ol { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; color: var(--slate); }
+.toc a { color: var(--petrol); text-decoration: none; }
+.toc a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Zwevende contactknop + paneel */
 .fab {
