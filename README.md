@@ -14,6 +14,7 @@ Eerste opzet: statische HTML/CSS/JS, geen build-stap. Opbouw als een "hub" (zwev
 | `over-mij.html` | Over Hanin, waarom Hanin, alle ervaringen (`#ervaringen`) |
 | `algemene-voorwaarden.html` | Algemene voorwaarden (concept) |
 | `privacy.html` | Privacyverklaring (concept) |
+| `404.html` | Pagina niet gevonden, met LinkedIn-kaart van Hanin. Zet zelf de juiste basis-URL, zodat hij op elke diepte werkt (ook na overstap naar een eigen domein). |
 
 ## Stijl
 
