@@ -20,6 +20,10 @@ Eerste opzet: statische HTML/CSS/JS, geen build-stap. Opbouw als een "hub" (zwev
 - Alle tokens staan bovenaan `assets/css/style.css`
 - Iconen: `assets/icons.svg` (SVG-sprite)
 
+## Deelvoorbeeld (WhatsApp, LinkedIn, enz.)
+
+Elke pagina heeft Open Graph-tags met `assets/img/og-image.jpg` (1200×630). WhatsApp bewaart een voorbeeld een tijd in de cache; test een nieuwe versie met een link als `.../betterbyhanin/?v=2`.
+
 ## Lokaal bekijken
 
 De iconen worden als externe SVG-sprite geladen, dus open de site via een lokale server (niet via `file://`):
@@ -40,5 +44,6 @@ Settings → Pages → Deploy from a branch → `main` / root.
 - [ ] Contactformulier en nieuwsbriefaanmelding: nu `mailto:`-links. Kies een formulierdienst (bijv. Formspree of Netlify Forms) of koppel de bestaande mailinglijst.
 - [ ] E-book "9 tips": link naar het echte bestand of aanmeldformulier (op de huidige site is de link leeg).
 - [ ] Klantlogo's: echte namen als alt-tekst.
-- [ ] Favicon en social-share-afbeelding.
+- [ ] Favicon.
+- [ ] Bij een eigen domein: de absolute URL's in `og:url`, `og:image` en `canonical` (in de `<head>` van elke pagina) aanpassen.
 - [ ] Teksten laten nalezen door Hanin.
