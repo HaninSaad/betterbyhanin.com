@@ -72,6 +72,59 @@
     if (fabPanel && !fabPanel.hidden) { toggleFab(false); fabBtn.focus(); }
   });
 
+  /* Nieuwsbrief ---------------------------------------------------------
+     Zet hier het aanmeldadres van de nieuwsbriefdienst (bijv. Formspree,
+     MailerLite of Brevo). Zolang dit leeg is, opent de aanmelding een
+     e-mail naar Hanin met naam en e-mailadres. */
+  const NEWSLETTER_ENDPOINT = "";
+
+  document.querySelectorAll("[data-newsletter]").forEach((form) => {
+    const email = form.querySelector('input[type="email"]');
+    const name = form.querySelector('input[name="naam"]');
+    const status = form.querySelector(".nb-status");
+    const button = form.querySelector('button[type="submit"]');
+    const say = (msg, isError) => {
+      status.textContent = msg;
+      status.classList.toggle("is-error", !!isError);
+    };
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const value = email.value.trim();
+      if (!value || !email.checkValidity()) {
+        say("Vul een geldig e-mailadres in, bijvoorbeeld naam@bedrijf.nl.", true);
+        email.setAttribute("aria-invalid", "true");
+        email.focus();
+        return;
+      }
+      email.removeAttribute("aria-invalid");
+
+      if (!NEWSLETTER_ENDPOINT) {
+        const body = "Ik meld me graag aan voor de nieuwsbrief.\n\nNaam: " + (name.value.trim() || "-") + "\nE-mailadres: " + value;
+        window.location.href = "mailto:info@betterbyhanin.com?subject=" + encodeURIComponent("Aanmelden nieuwsbrief") + "&body=" + encodeURIComponent(body);
+        say("Je mailprogramma opent met je aanmelding. Verstuur de mail, dan zet Hanin je op de lijst.");
+        return;
+      }
+
+      button.disabled = true;
+      say("Bezig met aanmelden…");
+      try {
+        const res = await fetch(NEWSLETTER_ENDPOINT, {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: new FormData(form),
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        form.reset();
+        say("Aangemeld. Check je inbox voor de bevestiging.");
+      } catch (err) {
+        say("Aanmelden lukte niet. Probeer het later opnieuw of mail naar info@betterbyhanin.com.", true);
+      } finally {
+        button.disabled = false;
+      }
+    });
+  });
+
   /* Filteren en zoeken (homepage) -------------------------------------- */
   const grid = document.querySelector("[data-grid]");
   if (!grid) return;

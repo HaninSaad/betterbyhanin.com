@@ -44,7 +44,8 @@ Settings → Pages → Deploy from a branch → `main` / root.
 ## Nog te doen
 
 - [ ] Afbeeldingen staan nog op de Wix-server van de huidige site (`static.wixstatic.com`). Voor livegang downloaden naar `assets/img/`.
-- [ ] Contactformulier en nieuwsbriefaanmelding: nu `mailto:`-links. Kies een formulierdienst (bijv. Formspree of Netlify Forms) of koppel de bestaande mailinglijst.
+- [ ] Contactformulier: nu `mailto:`-links. Kies een formulierdienst (bijv. Formspree).
+- [ ] Nieuwsbrief: het formulier staat op elke pagina, maar opent nu nog een e-mail. Kies een nieuwsbriefdienst (bijv. MailerLite, Brevo of Mailchimp), zet het aanmeldadres in `NEWSLETTER_ENDPOINT` in `assets/js/main.js` en zet de bestaande abonnees uit Wix over.
 - [ ] E-book "9 tips": link naar het echte bestand of aanmeldformulier (op de huidige site is de link leeg).
 - [ ] Klantlogo's: echte namen als alt-tekst.
 - [ ] Favicon.

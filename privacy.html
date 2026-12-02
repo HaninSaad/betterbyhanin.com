@@ -210,6 +210,23 @@
           </aside>
         </div>
 
+        <!-- Nieuwsbrief -->
+        <section class="newsletter" aria-labelledby="nb-title">
+          <div class="newsletter__intro">
+            <h2 id="nb-title">Ontvang de nieuwsbrief met tips</h2>
+            <p>Tips over HR en coaching van Hanin, in je inbox. Afmelden kan altijd.</p>
+          </div>
+          <form class="nb-form" data-newsletter novalidate>
+            <label class="sr-only" for="nb-naam">Naam</label>
+            <input class="field" id="nb-naam" name="naam" type="text" placeholder="Naam" autocomplete="name">
+            <label class="sr-only" for="nb-email">E-mailadres</label>
+            <input class="field" id="nb-email" name="email" type="email" placeholder="E-mailadres" autocomplete="email" required>
+            <button class="btn btn--primary" type="submit">Aanmelden</button>
+            <p class="nb-note">Je gegevens gebruiken we alleen voor de nieuwsbrief. Lees de <a href="privacy.html">privacyverklaring</a>.</p>
+            <p class="nb-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
         <footer class="footer">
           <div class="footer__id">
             <span>© <span data-year>2026</span> BetterbyHanin, Hanin Saad</span>

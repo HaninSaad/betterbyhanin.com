@@ -774,6 +774,48 @@ blockquote.quote-text { margin: 0; }
 .cta__actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .cta .btn--sand { background: var(--linen); }
 
+/* Nieuwsbrief */
+.newsletter {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  gap: 22px 40px;
+  align-items: center;
+  margin-top: 28px;
+  padding: clamp(26px, 3.4vw, 42px);
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+}
+.newsletter h2 { font-size: clamp(26px, 2.4vw, 34px); line-height: 1.15; }
+.newsletter__intro p { margin-top: 10px; color: var(--muted); }
+
+.nb-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto;
+  gap: 10px;
+}
+.field {
+  min-width: 0;
+  height: 52px;
+  padding: 0 20px;
+  border: 1px solid rgba(34, 73, 90, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  font-family: var(--font-text);
+  font-size: 18px;
+  color: var(--petrol);
+}
+.field::placeholder { color: #8a9aa1; }
+.field:focus { outline: none; border-color: var(--slate); box-shadow: 0 0 0 3px rgba(72, 101, 115, 0.18); }
+.field[aria-invalid="true"] { border-color: #a35a4a; }
+.nb-note, .nb-status { grid-column: 1 / -1; font-size: 15px; color: var(--muted); }
+.nb-note a { color: var(--slate); text-underline-offset: 3px; }
+.nb-status:empty { display: none; }
+.nb-status { color: var(--petrol); }
+.nb-status.is-error { color: #8f4a3c; }
+.nb-form .btn:disabled { opacity: 0.6; cursor: progress; }
+
 .footer {
   display: flex;
   flex-wrap: wrap;
@@ -1088,6 +1130,7 @@ mark.todo {
 
   .main { padding-top: 8px; }
   .split, .reasons { grid-template-columns: minmax(0, 1fr); }
+  .newsletter { grid-template-columns: minmax(0, 1fr); }
   .aside { position: static; }
 }
 
@@ -1111,6 +1154,7 @@ mark.todo {
   .clients__logos img { height: 42px; }
   .fab { right: 16px; bottom: 16px; }
   .figure { aspect-ratio: 4 / 3; }
+  .nb-form { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {
