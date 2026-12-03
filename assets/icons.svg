@@ -1,51 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style>symbol{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
-  </defs>
 
-  <symbol id="home" viewBox="0 0 24 24">
+  <symbol id="home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M3.5 10.5 12 4l8.5 6.5"/>
     <path d="M5.5 9v10.5h13V9"/>
     <path d="M10 19.5v-5h4v5"/>
   </symbol>
 
-  <symbol id="briefcase" viewBox="0 0 24 24">
+  <symbol id="briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3.5" y="7.5" width="17" height="12" rx="2"/>
     <path d="M9 7.5V6a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 6v1.5"/>
     <path d="M3.5 12.5h17"/>
     <path d="M11 12.5v1.5h2v-1.5"/>
   </symbol>
 
-  <symbol id="leaf" viewBox="0 0 24 24">
+  <symbol id="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M5 19c0-8 5-13.5 14-14-.2 9.5-5.5 14-14 14Z"/>
     <path d="M5 19c3-4 6-6.5 9.5-8.5"/>
   </symbol>
 
-  <symbol id="user" viewBox="0 0 24 24">
+  <symbol id="user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="8.5" r="3.8"/>
     <path d="M4.5 20c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"/>
   </symbol>
 
-  <symbol id="quote" viewBox="0 0 24 24">
+  <symbol id="quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M5 17.5c2.5-.5 4-2.3 4-5V7H4.5v5.5H9"/>
     <path d="M14.5 17.5c2.5-.5 4-2.3 4-5V7H14v5.5h4.5"/>
   </symbol>
 
-  <symbol id="book" viewBox="0 0 24 24">
+  <symbol id="book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5Z"/>
     <path d="M12 6v13.5"/>
   </symbol>
 
-  <symbol id="mail" viewBox="0 0 24 24">
+  <symbol id="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3.5" y="5.5" width="17" height="13" rx="2"/>
     <path d="m4 7 8 6 8-6"/>
   </symbol>
 
-  <symbol id="phone" viewBox="0 0 24 24">
+  <symbol id="phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M6.5 4h3l1.5 4-2 1.3a10 10 0 0 0 5.7 5.7l1.3-2 4 1.5v3a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4.5 6a2 2 0 0 1 2-2Z"/>
   </symbol>
 
-  <symbol id="linkedin" viewBox="0 0 24 24">
+  <symbol id="linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3.5" y="3.5" width="17" height="17" rx="3"/>
     <path d="M8 10.5v6"/>
     <path d="M8 7.6v.1"/>
@@ -53,70 +50,70 @@
     <path d="M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1.9 2.1 2.6v3.5"/>
   </symbol>
 
-  <symbol id="search" viewBox="0 0 24 24">
+  <symbol id="search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="11" cy="11" r="6.5"/>
     <path d="m16 16 4 4"/>
   </symbol>
 
-  <symbol id="collapse" viewBox="0 0 24 24">
+  <symbol id="collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="m12 7-5 5 5 5"/>
     <path d="m18 7-5 5 5 5"/>
   </symbol>
 
-  <symbol id="menu" viewBox="0 0 24 24">
+  <symbol id="menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M4 7h16M4 12h16M4 17h10"/>
   </symbol>
 
-  <symbol id="close" viewBox="0 0 24 24">
+  <symbol id="close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="m6 6 12 12M18 6 6 18"/>
   </symbol>
 
-  <symbol id="pulse" viewBox="0 0 24 24">
+  <symbol id="pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 19.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10Z"/>
     <path d="M7.5 12h2.2l1.3-2.2 2 4 1.3-1.8h2.2"/>
   </symbol>
 
-  <symbol id="route" viewBox="0 0 24 24">
+  <symbol id="route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="6" cy="18" r="2"/>
     <circle cx="18" cy="6" r="2"/>
     <path d="M8 18h7.5a3 3 0 0 0 0-6h-7a3 3 0 0 1 0-6H16"/>
   </symbol>
 
-  <symbol id="compass" viewBox="0 0 24 24">
+  <symbol id="compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="8.5"/>
     <path d="m15.5 8.5-2 5-5 2 2-5Z"/>
   </symbol>
 
-  <symbol id="layers" viewBox="0 0 24 24">
+  <symbol id="layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="m12 4 8.5 4.5L12 13 3.5 8.5Z"/>
     <path d="m3.5 12.5 8.5 4.5 8.5-4.5"/>
     <path d="m3.5 16.5 8.5 4.5 8.5-4.5"/>
   </symbol>
 
-  <symbol id="message" viewBox="0 0 24 24">
+  <symbol id="message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8.5A1.5 1.5 0 0 1 19 17h-8l-4.5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5Z"/>
     <path d="M8 10h8M8 13h5"/>
   </symbol>
 
-  <symbol id="calendar" viewBox="0 0 24 24">
+  <symbol id="calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3.5" y="5.5" width="17" height="15" rx="2"/>
     <path d="M3.5 10h17M8 3.5v4M16 3.5v4"/>
   </symbol>
 
-  <symbol id="spark" viewBox="0 0 24 24">
+  <symbol id="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 3.5c.6 4.6 3.9 7.9 8.5 8.5-4.6.6-7.9 3.9-8.5 8.5-.6-4.6-3.9-7.9-8.5-8.5 4.6-.6 7.9-3.9 8.5-8.5Z"/>
   </symbol>
 
-  <symbol id="heart" viewBox="0 0 24 24">
+  <symbol id="heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20Z"/>
   </symbol>
 
-  <symbol id="diamond" viewBox="0 0 24 24">
+  <symbol id="diamond" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M7 4.5h10l3.5 5L12 20 3.5 9.5Z"/>
     <path d="M3.5 9.5h17M9.5 4.5 8 9.5l4 10.5 4-10.5-1.5-5"/>
   </symbol>
 
-  <symbol id="arrow-left" viewBox="0 0 24 24">
+  <symbol id="arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path d="M19 12H5M11 6l-6 6 6 6"/>
   </symbol>
 </svg>

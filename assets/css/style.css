@@ -76,6 +76,17 @@ p { margin: 0; }
   flex: none;
 }
 
+/* Lijnstijl van de iconen hier zetten: iOS Safari past de stijl in het externe
+   sprite-bestand niet toe, waardoor iconen anders als zwarte vlakken verschijnen. */
+.icon,
+.quote-mark {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 :focus-visible {
   outline: 2px solid var(--petrol);
   outline-offset: 3px;
