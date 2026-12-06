@@ -12,6 +12,7 @@ Eerste opzet: statische HTML/CSS/JS, geen build-stap. Opbouw als een "hub" (zwev
 | `hr-advies.html` | HR advies |
 | `coaching.html` | Coaching |
 | `over-mij.html` | Over Hanin, waarom Hanin, alle ervaringen (`#ervaringen`) |
+| `actualiteiten.html` | Actualiteiten: nieuwsberichten als kaarten (nu nog voorbeeldinhoud) |
 | `algemene-voorwaarden.html` | Algemene voorwaarden (concept) |
 | `privacy.html` | Privacyverklaring (concept) |
 | `404.html` | Pagina niet gevonden, met LinkedIn-kaart van Hanin. Zet zelf de juiste basis-URL, zodat hij op elke diepte werkt (ook na overstap naar een eigen domein). |
@@ -51,6 +52,7 @@ Settings → Pages → Deploy from a branch → `main` / root.
 - [ ] Favicon.
 - [ ] Bij een eigen domein: de absolute URL's in `og:url`, `og:image` en `canonical` (in de `<head>` van elke pagina) aanpassen.
 - [ ] Teksten laten nalezen door Hanin.
+- [ ] Actualiteiten: de drie [Voorbeeld]-berichten in `actualiteiten.html` vervangen door echte berichten.
 - [ ] Algemene voorwaarden en privacyverklaring: termijnen tussen [haken] bevestigen, laten controleren, daarna de conceptmelding bovenaan verwijderen.
 - [ ] Btw-identificatienummer in de footer (wettelijk verplicht als BetterbyHanin btw-plichtig is).
 - [ ] Google Fonts en Wix-afbeeldingen zelf hosten, zodat er geen IP-adressen naar derden gaan (privacyverklaring daarna aanpassen).
